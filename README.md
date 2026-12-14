@@ -76,6 +76,7 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [Interior AI](https://interiorai.com/)
 - [DecorMatters](https://decormatters.com/)
 - [Reimagine Home](https://reimaginehome.ai/)
+- [Klarviz](https://klarviz.app/) - AI visualization for home renovation: upload a photo of your garden, kitchen or any room, describe your vision, and get a before/after rendering in seconds
 
 ---
 
